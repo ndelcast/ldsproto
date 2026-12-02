@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ladislas · Éco-surréalisme, peinture et fresques pour les océans</title>
+  <meta name="description" content="Ladislas Chachignot, artiste français basé à Barcelone. Peintures, fresques et live paintings éco-surréalistes pour reconnecter l'humanité au vivant et protéger les océans.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Gloock&family=Bricolage+Grotesque:opsz,wght@12..96,300;12..96,400;12..96,500;12..96,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- Curseur personnalisé (carrousel) -->
+  <div class="cursor" aria-hidden="true"><span>Glisser</span></div>
+
+  <!-- ============ HEADER ============ -->
+  <header class="header" data-header>
+    <a href="#top" class="header__logo" aria-label="Ladislas, accueil">
+      <img src="assets/img/logo.jpg" alt="Ladislas">
+    </a>
+    <nav class="header__nav" aria-label="Navigation principale">
+      <a href="#oeuvres">Œuvres</a>
+      <a href="#ocean">Projets océan</a>
+      <a href="#atelier">L'artiste</a>
+      <a href="#journal">Journal</a>
+      <a href="#boutique">Boutique</a>
+    </nav>
+    <a href="#contact" class="header__cta">Contact</a>
+    <button class="header__burger" aria-label="Ouvrir le menu" data-burger><span></span><span></span></button>
+  </header>
+
+  <div class="menu" data-menu>
+    <nav>
+      <a href="#oeuvres">Œuvres</a>
+      <a href="#ocean">Projets océan</a>
+      <a href="#atelier">L'artiste</a>
+      <a href="#journal">Journal</a>
+      <a href="#boutique">Boutique</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+
+  <main id="top">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="hero__slides" data-slides>
+        <figure class="hero__slide is-active" data-caption="Le Grand Bain · peinture digitale, 2020">
+          <img src="assets/img/p-grand-bain.jpg" alt="Le Grand Bain, visage immergé entouré de coquillages et de poissons">
+        </figure>
+        <figure class="hero__slide" data-caption="Giving oceans a helping hand · peinture digitale, 2022">
+          <img src="assets/img/p-helping-hand.jpg" alt="Une silhouette de corail tend la main à un homme bleu">
+        </figure>
+        <figure class="hero__slide" data-caption="Flowing woman · série 2022">
+          <img src="assets/img/bg-2.jpg" alt="Femme aux cheveux fluides sous un requin-marteau" style="object-position: 70% 50%">
+        </figure>
+      </div>
+      <div class="hero__veil"></div>
+
+      <div class="hero__content">
+        <p class="hero__kicker reveal-load" style="--d:.2s">Ladislas Chachignot · Peintre · Artiste digital · Illustrateur</p>
+        <h1 class="hero__title">
+          <span class="line"><span class="reveal-load" style="--d:.35s">J'imagine</span></span>
+          <span class="line"><span class="reveal-load" style="--d:.5s">et je peins</span></span>
+          <span class="line"><span class="reveal-load" style="--d:.65s"><em>pour l'océan.</em></span></span>
+        </h1>
+      </div>
+
+      <div class="hero__bottom">
+        <p class="hero__caption" data-caption-target>Le Grand Bain · peinture digitale, 2020</p>
+        <div class="hero__dots" data-dots></div>
+        <a href="#manifeste" class="hero__scroll">Plonger <span aria-hidden="true">↓</span></a>
+      </div>
+
+      <svg class="badge" viewBox="0 0 200 200" aria-hidden="true">
+        <defs><path id="circle" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs>
+        <text textLength="486" lengthAdjust="spacing"><textPath href="#circle" textLength="486">Éco-surréalisme · Art pour le vivant · </textPath></text>
+        <circle cx="100" cy="100" r="32" />
+        <path d="M100 82 c 10 8 10 28 0 36 c -10 -8 -10 -28 0 -36z M84 100 c 8 -6 24 -6 32 0" />
+      </svg>
+    </section>
+
+    <!-- ============ MANIFESTE ============ -->
+    <section class="manifesto" id="manifeste">
+      <p class="eyebrow">Bonjour !</p>
+      <p class="manifesto__text" data-words>
+        Je suis Ladislas, artiste français. J'utilise la créativité et l'imagination pour reconnecter l'humanité à la nature. Mes peintures surréalistes rendent hommage à la beauté, à la diversité et à la richesse des trésors naturels de la planète&nbsp;: de la terre au ciel, jusqu'aux profondeurs des océans.
+      </p>
+      <div class="manifesto__aside">
+        <p>En explorant des réalités alternatives, je propose de nouveaux récits pour aborder les défis climatiques de notre époque, avec un objectif&nbsp;: inspirer une (re)connexion positive et émotionnelle entre le public et la biodiversité.</p>
+        <a href="#atelier" class="link-arrow">Découvrir l'artiste</a>
+      </div>
+    </section>
+
+    <!-- ============ ŒUVRES (carrousel) ============ -->
+    <section class="works" id="oeuvres">
+      <div class="works__head">
+        <h2 class="section-title">Œuvres <em>&amp; projets</em></h2>
+        <div class="filters" role="tablist" aria-label="Filtrer les œuvres" data-filters>
+          <button class="is-active" data-filter="all">Tout</button>
+          <button data-filter="fresque">Fresques</button>
+          <button data-filter="peinture">Peintures</button>
+          <button data-filter="live">Live painting</button>
+          <button data-filter="collab">Collabs</button>
+        </div>
+      </div>
+
+      <div class="works__track" data-track>
+        <article class="card" data-cat="live collab">
+          <div class="card__media"><img src="assets/img/p-ocean-gala.jpg" alt="" loading="lazy"></div>
+          <div class="card__tags"><span>Intérieur</span><span>Live painting</span></div>
+          <h3>The Ocean Gala NYC</h3>
+          <p>New York · 2026</p>
+        </article>
+        <article class="card" data-cat="fresque">
+          <div class="card__media"><img src="assets/img/p-biennale-aix.jpg" alt="" loading="lazy"></div>
+          <div class="card__tags"><span>Intérieur</span><span>Fresque</span></div>
+          <h3>L'Horizon des possibles</h3>
+          <p>Biennale d'Art Aix-en-Provence · 2026</p>
+        </article>
+        <article class="card" data-cat="live collab">
+          <div class="card__media"><img src="assets/img/p-unoc.jpg" alt="" loading="lazy"></div>
+          <div class="card__tags"><span>Extérieur</span><span>Live painting</span></div>
+          <h3>Tidal Shifts</h3>
+          <p>Conférence des Nations unies sur l'océan · Nice</p>
+        </article>
+        <article class="card" data-cat="fresque collab">
+          <div class="card__media"><img src="assets/img/p-bacalar.jpg" alt="" loading="lazy"></div>
+          <div class="card__tags"><span>Extérieur</span><span>Fresque</span><span>Collab</span></div>
+          <h3>Mesoamerican Reef Day</h3>
+          <p>Fresque collaborative · Bacalar, Mexique</p>
+        </article>
+        <article class="card" data-cat="collab">
+          <div class="card__media"><img src="assets/img/p-alma-selva.jpg" alt="" loading="lazy"></div>
+          <div class="card__tags"><span>Collab</span><span>Textile</span></div>
+          <h3>Alma Selva</h3>
+          <p>Capsule Kaihana · foulard en soie</p>
+        </article>
+        <article class="card" data-cat="fresque">
+          <div class="card__media"><img src="assets/img/p-mahe.jpg" alt="" loading="lazy"></div>
+          <div class="card__tags"><span>Extérieur</span><span>Fresque</span></div>
+          <h3>Mahé Ocean Murals</h3>
+          <p>Festival · Seychelles</p>
+        </article>
+        <article class="card" data-cat="peinture">
+          <div class="card__media"><img src="assets/img/p-cascade.jpg" alt="" loading="lazy"></div>
+          <div class="card__tags"><span>Intérieur</span><span>Peinture</span></div>
+          <h3>Cascade I</h3>
+          <p>Acrylique sur panneau de bois découpé</p>
+        </article>
+        <article class="card" data-cat="collab">
+          <div class="card__media"><img src="assets/img/p-blue-genes.jpg" alt="" loading="lazy"></div>
+          <div class="card__tags"><span>Intérieur</span><span>Collab</span></div>
+          <h3>Puzzle géant Blue Genes</h3>
+          <p>Activité collaborative art et science</p>
+        </article>
+        <article class="card" data-cat="fresque">
+          <div class="card__media"><img src="assets/img/p-alliance.jpg" alt="" loading="lazy"></div>
+          <div class="card__tags"><span>Extérieur</span><span>Fresque</span></div>
+          <h3>Alliance Française</h3>
+          <p>Fresque · Seychelles</p>
+        </article>
+        <article class="card" data-cat="peinture">
+          <div class="card__media"><img src="assets/img/p-tourbillon.jpg" alt="" loading="lazy"></div>
+          <div class="card__tags"><span>Intérieur</span><span>Peinture</span></div>
+          <h3>Le Tourbillon du changement</h3>
+          <p>Technique mixte sur toile · 40 × 40 cm</p>
+        </article>
+        <article class="card" data-cat="fresque">
+          <div class="card__media"><img src="assets/img/p-ceret.jpg" alt="" loading="lazy"></div>
+          <div class="card__tags"><span>Intérieur</span><span>Fresque</span></div>
+          <h3>Fresque intérieure</h3>
+          <p>Céret, France</p>
+        </article>
+        <article class="card" data-cat="peinture">
+          <div class="card__media"><img src="assets/img/p-feuilles.jpg" alt="" loading="lazy"></div>
+          <div class="card__tags"><span>Intérieur</span><span>Peinture</span></div>
+          <h3>Regarder tomber les feuilles</h3>
+          <p>Peinture</p>
+        </article>
+        <article class="card" data-cat="collab">
+          <div class="card__media"><img src="assets/img/p-rythme-vagues.jpg" alt="" loading="lazy"></div>
+          <div class="card__tags"><span>Collab</span><span>Skateboard</span></div>
+          <h3>Le Rythme des vagues</h3>
+          <p>Moss Foundation · 2024</p>
+        </article>
+        <article class="card" data-cat="collab">
+          <div class="card__media"><img src="assets/img/p-sperry.jpg" alt="" loading="lazy"></div>
+          <div class="card__tags"><span>Collab</span><span>Mode</span></div>
+          <h3>Sperry SeaCycled</h3>
+          <p>Collection capsule</p>
+        </article>
+      </div>
+
+      <div class="works__foot">
+        <div class="progress"><span data-progress></span></div>
+        <a href="https://www.ladislasdesign.com/portfolio/" class="link-arrow">Tout le portfolio</a>
+      </div>
+    </section>
+
+    <!-- ============ PROJETS OCÉAN (façon « Heritage project ») ============ -->
+    <section class="ocean" id="ocean">
+      <div class="ocean__bg" data-parallax><img src="assets/img/bg-4.jpg" alt=""></div>
+      <div class="ocean__inner">
+        <p class="eyebrow eyebrow--light">Art &amp; engagement</p>
+        <h2 class="ocean__title">Peindre<br><em>pour protéger</em><br>le vivant</h2>
+        <p class="ocean__lead">À travers des peintures, des fresques et des projets collaboratifs menés avec des organisations scientifiques et environnementales, je veux éveiller les consciences, ouvrir le dialogue et susciter l'action. Non par la peur, mais par l'émerveillement et l'espoir.</p>
+
+        <dl class="stats">
+          <div><dt data-count="3">3</dt><dd>événements des Nations unies<br>2024 · 2025 · 2026</dd></div>
+          <div><dt data-count="30" data-suffix="+">30+</dt><dd>expositions dans le monde<br>depuis 2014</dd></div>
+          <div><dt data-count="12">12</dt><dd>années d'expositions,<br>de Los Angeles à New York</dd></div>
+        </dl>
+
+        <ul class="engagements">
+          <li><span>2026</span><strong>World Ocean Day · New York</strong><em>Activation « Tidal Shifts », Ocean Gala Peaceboat US</em></li>
+          <li><span>2025</span><strong>UNOC · Nice</strong><em>Live painting avec la PangeaSeed Foundation</em></li>
+          <li><span>2025</span><strong>Restore Coral · Mexique</strong><em>Fresque collaborative pour le récif mésoaméricain</em></li>
+          <li><span>2024</span><strong>World Ocean Congress · Barcelone</strong><em>Communauté art-science « Blue Genes »</em></li>
+          <li><span>2022</span><strong>SeaChange Artbook</strong><em>Une décennie d'artivisme pour les océans</em></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ L'ARTISTE ============ -->
+    <section class="artist" id="atelier">
+      <div class="artist__visual">
+        <img src="assets/img/n-vaj.jpg" alt="Ladislas dans son atelier" loading="lazy">
+        <span class="artist__sticker">Barcelone · Marseille</span>
+      </div>
+      <div class="artist__text">
+        <p class="eyebrow">L'artiste</p>
+        <h2 class="section-title">Un univers qu'il appelle <em>l'éco-surréalisme</em></h2>
+        <p>Artiste autodidacte, Ladislas a commencé par l'art digital et l'illustration avant de passer à l'acrylique, à l'aquarelle puis à la fresque murale. Son œuvre explore la biodiversité, l'équilibre écologique et notre lien émotionnel au monde naturel.</p>
+        <p>Il puise son inspiration dans la vie marine et collabore avec la PangeaSeed Foundation (Hawaï), l'Institut de Sciences Marines de Barcelone, Restore Coral (Mexique) ou la Moss Foundation (Australie).</p>
+        <blockquote>« La nature est l'endroit où je trouve la paix et où je me reconnecte à la magie de la vie sur Terre. »</blockquote>
+      </div>
+    </section>
+
+    <!-- ============ CLIENTS ============ -->
+    <section class="clients" aria-label="Ils m'ont fait confiance">
+      <p class="eyebrow">Ils m'ont fait confiance</p>
+      <div class="marquee">
+        <div class="marquee__row" data-marquee>
+          <img src="assets/img/logo-adobe.png" alt="Adobe">
+          <img src="assets/img/logo-PangeaSeed.png" alt="PangeaSeed Foundation">
+          <img src="assets/img/logo-Sperry.png" alt="Sperry">
+          <img src="assets/img/logo-ICM.png" alt="Institut de Ciències del Mar">
+          <img src="assets/img/logo-C-SIC.png" alt="CSIC">
+          <img src="assets/img/logo-BlueGenes.png" alt="Blue Genes">
+          <img src="assets/img/logo-GoodKarmaProjects.png" alt="Good Karma Projects">
+          <img src="assets/img/logo-wired-mag.png" alt="Wired">
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ JOURNAL ============ -->
+    <section class="journal" id="journal">
+      <div class="journal__head">
+        <h2 class="section-title">Le <em>journal</em></h2>
+        <a href="https://www.ladislasdesign.com/blog-2/" class="link-arrow">Tous les articles</a>
+      </div>
+      <div class="journal__grid">
+        <article class="post post--big">
+          <div class="post__media"><img src="assets/img/n-kaihana.jpg" alt="" loading="lazy"></div>
+          <p class="post__cat">Art digital · Illustration</p>
+          <h3>Nouvelle collaboration avec Kaihana&nbsp;: le foulard en soie « Alma Selva »</h3>
+          <p>Une marque française de beachwear qui partage le même amour de l'océan et s'aligne sur ma vision artistique.</p>
+        </article>
+        <article class="post">
+          <div class="post__media"><img src="assets/img/n-podcast.jpg" alt="" loading="lazy"></div>
+          <p class="post__cat">Projets environnementaux</p>
+          <h3>Podcast #accioclima&nbsp;: Narrativas que transforman</h3>
+        </article>
+        <article class="post">
+          <div class="post__media"><img src="assets/img/p-unoc.jpg" alt="" loading="lazy"></div>
+          <p class="post__cat">Art · Environnement</p>
+          <h3>UNOC 25, Nice&nbsp;: live painting « Tidal Shifts »</h3>
+        </article>
+        <article class="post">
+          <div class="post__media"><img src="assets/img/p-let-it-breathe.jpg" alt="" loading="lazy"></div>
+          <p class="post__cat">Presse</p>
+          <h3>Interview dans le Visual Art Journal n°10</h3>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ BOUTIQUE ============ -->
+    <section class="shop" id="boutique">
+      <div class="shop__text">
+        <p class="eyebrow">Boutique</p>
+        <h2>Tirages, originaux<br><em>et objets d'art</em></h2>
+        <a href="https://www.ladislasdesign.com/shop/" class="btn">Explorer la boutique</a>
+      </div>
+      <div class="shop__stack">
+        <img src="assets/img/p-helping-hand.jpg" alt="" loading="lazy">
+        <img src="assets/img/p-grand-bain.jpg" alt="" loading="lazy">
+        <img src="assets/img/p-tourbillon.jpg" alt="" loading="lazy">
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer" id="contact">
+    <div class="footer__top">
+      <h2 class="footer__title">Restons<br><em>en lien&nbsp;!</em></h2>
+      <div class="footer__form">
+        <p>Projets, fresques, collaborations ou simple envie d'échanger&nbsp;: écrivez-moi.</p>
+        <a class="footer__mail" href="mailto:contact@ladislasdesign.com">contact@ladislasdesign.com</a>
+        <form class="newsletter" data-newsletter>
+          <label for="nl-email" class="sr-only">Votre e-mail</label>
+          <input id="nl-email" type="email" placeholder="Votre e-mail pour la newsletter" required>
+          <button type="submit">S'inscrire</button>
+        </form>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <nav>
+        <a href="#oeuvres">Œuvres</a><a href="#ocean">Projets océan</a><a href="#atelier">L'artiste</a><a href="#boutique">Boutique</a>
+      </nav>
+      <nav class="footer__social">
+        <a href="https://www.instagram.com/ladislas_c/">Instagram</a>
+        <a href="https://www.behance.net/">Behance</a>
+        <a href="https://www.linkedin.com/">LinkedIn</a>
+        <a href="https://www.facebook.com/">Facebook</a>
+      </nav>
+      <p>© 2026 Ladislas Chachignot · Éco-surréalisme</p>
+    </div>
+    <p class="footer__giant" aria-hidden="true">Ladislas</p>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
