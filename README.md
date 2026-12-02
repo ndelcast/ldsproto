@@ -2,8 +2,6 @@
 
 **Voir le prototype en ligne : https://ndelcast.github.io/ldsproto/**
 
-Landing page éco-surréaliste pour l'artiste Ladislas Chachignot, inspirée de la structure de [dulk.es](https://dulk.es/) et construite avec le contenu et les œuvres de [ladislasdesign.com](https://www.ladislasdesign.com/).
-
 ## Sections
 
 - Hero plein écran en diaporama d'œuvres
